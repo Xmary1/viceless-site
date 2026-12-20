@@ -1,0 +1,81 @@
+body{
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+header,main,footer{
+    padding: 25px;
+    text-align: left;
+}
+header{
+    border-bottom: 2px solid #333;
+    padding: 10px 20px;
+}
+header h1{
+    font-size: 2em;
+    margin: 0;
+
+}
+a{
+    color: #e63946;
+    text-decoration: none;
+}
+a:hover{
+    color:rgb(229, 255, 0);
+}
+nav{
+    background-color: #1a1a1a;
+    ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: left;
+    gap: 20px;
+    }
+
+}
+section{
+    padding: 30px 0;
+    border-bottom: 1px solid #222;
+}
+main{
+    max-width: 900px;
+    margin: 0 auto;
+}
+.concert-card{
+    background-color: #1a1a1a;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    border-left: 5px solid #e63946;
+}
+#merch-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius:6px;
+}
+.merch-card{
+    background-color: #1a1a1a;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    width: calc(33.333% - 20px);
+    box-sizing: border-box;
+}
+.merch-card img{
+    width: 100px;
+    height: auto    ;
+    object-fit: cover;
+}
+header h1 img{
+    width: 150px;
+    height: auto;
+    display: block;
+}

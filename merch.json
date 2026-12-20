@@ -1,0 +1,18 @@
+[
+    {
+        "name":"T-shirt:",
+        "price":"$20",
+        "description":"A comfortable cotton T-shirt with a stylish Viceless logo.",
+        "image":"images/t-shirt.jpg",
+        "order_link":"https://example.com/tshirt"
+
+    },
+
+    {
+        "name":"Lighter:",
+        "price":"$2",
+        "description":"A trustworthy lighter for your everyday use.",
+        "image":"images/lighter.png",
+        "order_link":"https://example.com/lighter"
+    }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2027-02-14",
+    "city": "Suceava",
+    "venue": "Example Club",
+    "tickets": "https://example.com"
+  },
+  {
+    "date": "2027-03-01",
+    "city": "Iași",
+    "venue": "Another Venue",
+    "tickets": "https://example.com"
+  }
+]
