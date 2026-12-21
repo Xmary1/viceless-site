@@ -1,53 +1,61 @@
-# Viceless — Official Band Website
+# Viceless — Official Website
 
-Official website for **Viceless**, built to share upcoming concerts, merchandise, and band updates.
+The official multi-page website for **Viceless**, a nu/alt-metal band from Suceava, Romania. Designed with a dark, gritty aesthetic featuring deep blacks, charcoal greys, and blood-red accents.
 
-**Live site:** https://xmary1.github.io/viceless-site/
+## Features
 
-## Built With
-
-* **HTML5** — semantic page structure
-* **CSS3** — dark theme styling, Flexbox navigation, and responsive CSS Grid layout
-* **Vanilla JavaScript** — dynamically loads and renders concerts and merch from JSON via `fetch()`
-* **JSON** — lightweight data files for easy content updates without editing HTML
-* **GitHub Pages** — automated public hosting over HTTPS
+- **Multi-Page Architecture**: Cleanly separated sections (`index.html`, `about.html`, `concerts.html`, `merch.html`, `socials.html`) for better readability and focused layouts.
+- **EP-First Landing Page**: Dedicated hero section highlighting the debut EP ***CHITIN*** with direct streaming links and a tracklist.
+- **Sticky 3-Column Header**: Translucent dark-glass navigation bar with a clickable band logo (Home link), page navigation with active-state indicators, and direct social app icon links (Instagram, YouTube, Spotify).
+- **Custom ASCII Centipede (`centipede.js`)**: A large-scale, real-time HTML5 `<canvas>` overlay featuring a detailed, multi-jointed *Scolopendra*-style centipede built from morphing ASCII characters, shaded in dark grey with subtle white highlights and blood-red accents. It autonomously patrols the screen edges using smooth, wide-radius turning arcs without interfering with page interactions.
+- **Design System**: Powered by CSS custom properties (`:root` variables) and paired Google Fonts for consistent typography and theming across all pages.
 
 ## Project Structure
 
 ```text
 viceless-site/
-├── images/
-│   ├── viceless_logo.png
-│   ├── t-shirt.jpg
-│   └── lighter.png
-├── concerts.json    # Concert dates, cities, venues, and ticket links
-├── merch.json       # Merch items, prices, descriptions, images, and order links
-├── index.html       # Main page layout
-├── style.css        # Styling and responsive grid rules
-├── script.js        # Fetches JSON data and renders cards into the DOM
-└── README.md
+├── index.html          # Home page (CHITIN EP hero & tracklist)
+├── about.html          # Band bio and lineup
+├── concerts.html       # Tour dates and show info
+├── merch.html          # Merchandise grid
+├── socials.html        # Concert photos, videos, and social highlights
+├── style.css           # Global styles, CSS variables, and layout rules
+├── script.js           # Site interactivity and dynamic data loading
+├── centipede.js        # Custom ASCII centipede canvas animation
+└── images/             # Band logos, cover art, and media assets
 ```
 
-## Updating Content
+## Tech Stack
 
-You don't need to touch HTML to add a new gig or merch item:
+- **HTML5**
+- **CSS3** (Custom Properties, Flexbox, Backdrop Filter, Media Queries)
+- **Vanilla JavaScript** (HTML5 `<canvas>` API)
+- **Git & GitHub Pages** (Version control and hosting)
 
-* **Add a concert:** Open `concerts.json` and append a new object with `date`, `city`, `venue`, and `tickets`.
-* **Add merch:** Put the product photo inside `images/`, then add a new entry to `merch.json` with `name`, `price`, `image`, `description`, and `orderLink`.
+## Local Development
 
-After making changes locally, push them to update the live site automatically:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/xmary1/viceless-site.git
+   ```
+2. Open the project folder in **VS Code**.
+3. Run the site locally using the **Live Server** extension (or open `index.html` in a browser).
+
+## Deployment
+
+Changes pushed to the `main` branch are automatically deployed via GitHub Pages:
 
 ```bash
 git add .
-git commit -m "Update concerts/merch"
+git commit -m "Describe your changes"
 git push
 ```
 
-## Running Locally
+Live site: [https://xmary1.github.io/viceless-site/](https://xmary1.github.io/viceless-site/)
 
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/Xmary1/viceless-site.git](https://github.com/Xmary1/viceless-site.git)
-   ```
-2. Open the folder in VS Code.
-3. Start the **Live Server** extension (`Go Live` in the bottom-right corner) so `fetch()` can load the local JSON files properly.
+## Roadmap
+
+- [ ] Style the *CHITIN* hero section and tracklist on `index.html`
+- [ ] Populate and style `about.html`, `concerts.html`, `merch.html`, and `socials.html`
+- [ ] Add responsive mobile navigation menu
+- [ ] Add Open Graph (`og:`) meta tags for rich social link previews
