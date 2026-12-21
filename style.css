@@ -1,15 +1,27 @@
+:root{
+    --primary-color: #e63946;
+    --secondary-color: #1a1a1a;
+    --text-color: #ffffff;
+    --background-color: #0d0d0d;
+    --border-color: #333333;
+    --font-heading: "Bebas Neue", sans-serif;
+    --font-body: "Syne Mono", sans-serif;
+}
+
+
 body{
-    background-color: #0d0d0d;
-    color: #ffffff;
-    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
     margin: 0;
 }
 header,main{
     padding: 25px;
     text-align: left;
 }
+
 header{
-    border-bottom: 2px solid #333;
+    border-bottom: 2px solid var(--border-color);
     padding: 10px 20px;
 }
 header h1{
@@ -17,15 +29,37 @@ header h1{
     margin: 0;
 
 }
+.brand-logo{
+    display: inline-block;
+    transition: opacity0.2s ease, transoform 0.2s ease;
+}
+.brand-logo img {
+    width: 150px;   /* tweak this number until it feels right */
+    height: auto;
+    display: block;
+}
+.brand-logo:hover{
+    opacity: 0.8;
+    transform: scale(1.03);
+}
+.header-socials svg{
+    width: 24px;
+    height: 24px;
+    fill: var(--text-color);
+    
+    
+}
+svg:hover{
+    fill: var(--primary-color);
+}
 a{
-    color: #e63946;
+    color: var(--primary-color);
     text-decoration: none;
 }
 a:hover{
     color:rgb(229, 255, 0);
 }
 nav{
-    background-color: #1a1a1a;
     ul{
     list-style: none;
     padding: 0;
@@ -37,19 +71,19 @@ nav{
 }
 section{
     padding: 30px 0;
-    border-bottom: 1px solid #222;
+    border-bottom: 1px solid var(--border-color);
 }
 main{
     max-width: 900px;
     margin: 0 auto;
 }
 .concert-card{
-    background-color: #1a1a1a;
+    background-color: var(--secondary-color);
     padding: 16px;
     margin-bottom: 20px;
     border-radius: 8px;
-    border: 1px solid #333;
-    border-left: 5px solid #e63946;
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--primary-color);
 }
 #merch-list{
     display: flex;
@@ -62,10 +96,10 @@ img{
     border-radius:6px;
 }
 .merch-card{
-    background-color: #1a1a1a;
+    background-color:  var(--secondary-color);
     padding: 16px;
     border-radius: 8px;
-    border: 1px solid #333;
+    border: 1px solid var(--border-color);
     width: calc(33.333% - 20px);
     box-sizing: border-box;
 }
@@ -86,12 +120,25 @@ header h1 img{
     gap: 20px;
     
 }
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background-color: rgba(13, 13, 13, 0.85);
+    backdrop-filter: blur(10px);
+}
 .socials-card{
     
-    background-color: #333;
+    background-color: var(--secondary-color);
     padding: 10px;
     border-radius: 16px;
-    border: 1px solid #ff0000;
+    border: 1px solid var(--primary-color);
     width: calc(33.333% - 20px);
     box-sizing: border-box;
     display: flex;
@@ -100,9 +147,28 @@ header h1 img{
     flex-wrap: wrap;
     gap: 10px;
     width: 100%;
-}
+}   
 footer{
     text-align: center;
     padding: 20px;
-    border-top: 2px solid #333;
+    border-top: 2px solid var(--border-color);
+}
+#centipede-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+main {
+    position: relative;
+    z-index: 2;
+}
+
+@media (max-width: 768px) {
+    #centipede-canvas {
+        display: none;
+    }
 }
